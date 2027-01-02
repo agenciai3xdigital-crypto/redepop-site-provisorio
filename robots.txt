@@ -1,0 +1,24 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /conta
+Disallow: /api
+Disallow: /carrinho
+Disallow: /produtos?
+Disallow: /blog?
+
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+Allow: /
+Disallow: /admin
+Disallow: /conta
+Disallow: /api
+Disallow: /carrinho
+Disallow: /produtos?
+Disallow: /blog?
+
+Sitemap: https://redepoppetcenter.com/sitemap.xml
